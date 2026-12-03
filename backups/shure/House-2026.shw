@@ -1,4 +1,4 @@
-<show date="Mon Mar 23 2026" time="10:25:10" appl_version="7.8.1.56" version="1.0" source="Ultron.local">
+<show date="Wed Dec 2 2026" source="MacBookPro.home.arpa" appl_version="7.9.0.104" version="1.0" time="19:38:51">
     <show_properties version="1.0">
         <show_info>
             <name>DHS Theatre</name>
@@ -10,7 +10,6 @@
             <phone/>
             <email/>
             <remember_poc>false</remember_poc>
-            <graphic/>
         </point_of_contact_info>
         <venue_info>
             <name/>
@@ -41,8 +40,8 @@
             <ip_address type="3">0</ip_address>
             <ip_subnet type="3">0</ip_subnet>
             <ip_gateway type="3">0</ip_gateway>
-            <scan_freq_step_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
-            <scan_rbw_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
+            <scan_freq_step_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
+            <scan_rbw_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
             <start type="3">0</start>
             <end type="3">0</end>
             <band type="10">G50</band>
@@ -96,8 +95,8 @@
             <ip_address type="3">0</ip_address>
             <ip_subnet type="3">0</ip_subnet>
             <ip_gateway type="3">0</ip_gateway>
-            <scan_freq_step_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
-            <scan_rbw_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
+            <scan_freq_step_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
+            <scan_rbw_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
             <start type="3">0</start>
             <end type="3">0</end>
             <band type="10">G50</band>
@@ -151,8 +150,8 @@
             <ip_address type="3">0</ip_address>
             <ip_subnet type="3">0</ip_subnet>
             <ip_gateway type="3">0</ip_gateway>
-            <scan_freq_step_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
-            <scan_rbw_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
+            <scan_freq_step_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
+            <scan_rbw_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
             <start type="3">0</start>
             <end type="3">0</end>
             <band type="10">G50</band>
@@ -206,8 +205,8 @@
             <ip_address type="3">0</ip_address>
             <ip_subnet type="3">0</ip_subnet>
             <ip_gateway type="3">0</ip_gateway>
-            <scan_freq_step_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
-            <scan_rbw_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
+            <scan_freq_step_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
+            <scan_rbw_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
             <start type="3">0</start>
             <end type="3">0</end>
             <band type="10">G50</band>
@@ -261,8 +260,8 @@
             <ip_address type="3">0</ip_address>
             <ip_subnet type="3">0</ip_subnet>
             <ip_gateway type="3">0</ip_gateway>
-            <scan_freq_step_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
-            <scan_rbw_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
+            <scan_freq_step_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
+            <scan_rbw_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
             <start type="3">0</start>
             <end type="3">0</end>
             <band type="10">G50</band>
@@ -316,8 +315,8 @@
             <ip_address type="3">0</ip_address>
             <ip_subnet type="3">0</ip_subnet>
             <ip_gateway type="3">0</ip_gateway>
-            <scan_freq_step_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
-            <scan_rbw_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
+            <scan_freq_step_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
+            <scan_rbw_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
             <start type="3">0</start>
             <end type="3">0</end>
             <band type="10">G50</band>
@@ -371,8 +370,8 @@
             <ip_address type="3">0</ip_address>
             <ip_subnet type="3">0</ip_subnet>
             <ip_gateway type="3">0</ip_gateway>
-            <scan_freq_step_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
-            <scan_rbw_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
+            <scan_freq_step_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
+            <scan_rbw_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
             <start type="3">0</start>
             <end type="3">0</end>
             <band type="10">G50</band>
@@ -426,8 +425,8 @@
             <ip_address type="3">0</ip_address>
             <ip_subnet type="3">0</ip_subnet>
             <ip_gateway type="3">0</ip_gateway>
-            <scan_freq_step_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
-            <scan_rbw_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
+            <scan_freq_step_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
+            <scan_rbw_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
             <start type="3">0</start>
             <end type="3">0</end>
             <band type="10">G50</band>
@@ -481,8 +480,8 @@
             <ip_address type="3">0</ip_address>
             <ip_subnet type="3">0</ip_subnet>
             <ip_gateway type="3">0</ip_gateway>
-            <scan_freq_step_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
-            <scan_rbw_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
+            <scan_freq_step_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
+            <scan_rbw_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
             <start type="3">0</start>
             <end type="3">0</end>
             <band type="10">G50</band>
@@ -536,8 +535,8 @@
             <ip_address type="3">0</ip_address>
             <ip_subnet type="3">0</ip_subnet>
             <ip_gateway type="3">0</ip_gateway>
-            <scan_freq_step_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
-            <scan_rbw_capability type="10">;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
+            <scan_freq_step_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_freq_step_capability>
+            <scan_rbw_capability type="10">;;;;;;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</scan_rbw_capability>
             <start type="3">0</start>
             <end type="3">0</end>
             <band type="10">G50</band>
@@ -825,13 +824,13 @@
                 <id coordination_include="false" active_channel="true">712966E3-C568-4FF5-93F3-9B41E6D0EEEE</id>
                 <id coordination_include="false" active_channel="true">8815F098-3CE3-4FBB-BCE2-B77F09D99D07</id>
                 <id coordination_include="false" active_channel="true">CCBE51BC-907F-48B4-A17E-1AF199F68EB0</id>
-                <id coordination_include="false" active_channel="true">981A7F33-3667-49BC-BD3C-A02B8CF70F4A</id>
+                <id coordination_include="true" active_channel="true">981A7F33-3667-49BC-BD3C-A02B8CF70F4A</id>
                 <id coordination_include="false" active_channel="true">94CF2276-188E-4B2B-9508-77053F97E988</id>
                 <id coordination_include="false" active_channel="true">25ADD7A6-20E1-4BD4-8375-962184356217</id>
                 <id coordination_include="false" active_channel="true">6049FC1F-D12A-4525-B458-59E58065DF09</id>
             </channels>
-            <active_channel_list sort_order="0" sort_col="-1"/>
-            <backup_channel_list sort_order="0" sort_col="-1"/>
+            <active_channel_list sort_col="-1" sort_order="0"/>
+            <backup_channel_list sort_col="-1" sort_order="0"/>
         </channel_management>
         <scan_data version="1.3">
             <merged_scans/>
@@ -1185,7 +1184,7 @@
                     <type>1</type>
                     <db_source>4</db_source>
                     <power>500000</power>
-                    <exclude>true</exclude>
+                    <exclude>false</exclude>
                 </channel>
                 <channel>
                     <number>26</number>
@@ -1393,9 +1392,9 @@
         </band_planning>
     </coordination_info>
     <CFLs version="1.0">
-        <CFL user="" zone_uuid="8a4c01fd-df4c-4d3f-8c8f-6a75df104e54" date="Tue Mar 10 2026" time="07:20:57" part="1" id="7b9caff2-8c28-4eec-b0e5-2df8f671ce72" parts="1" zone="Default" version="0.3" machine="Ultron.local">
-            <frequencies count="22" units="KHz">
-                <frequency gr_ch="G:-- Ch:--" value="475325">
+        <CFL parts="1" date="Tue Mar 10 2026" zone="Default" zone_uuid="47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3" user="" machine="Ultron.local" version="0.3" time="07:20:57" id="7b9caff2-8c28-4eec-b0e5-2df8f671ce72" part="1">
+            <frequencies units="KHz" count="22">
+                <frequency value="475325" gr_ch="G:-- Ch:--">
                     <series>QLXD</series>
                     <band>G50</band>
                     <tx_profile/>
@@ -1414,7 +1413,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:-- Ch:--" value="475800">
+                <frequency value="475800" gr_ch="G:-- Ch:--">
                     <series>QLXD</series>
                     <band>G50</band>
                     <tx_profile/>
@@ -1433,7 +1432,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:-- Ch:--" value="480000">
+                <frequency value="480000" gr_ch="G:-- Ch:--">
                     <series>QLXD</series>
                     <band>G50</band>
                     <tx_profile/>
@@ -1452,7 +1451,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:-- Ch:--" value="480800">
+                <frequency value="480800" gr_ch="G:-- Ch:--">
                     <series>QLXD</series>
                     <band>G50</band>
                     <tx_profile/>
@@ -1471,7 +1470,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:-- Ch:--" value="482600">
+                <frequency value="482600" gr_ch="G:-- Ch:--">
                     <series>QLXD</series>
                     <band>G50</band>
                     <tx_profile/>
@@ -1490,7 +1489,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:-- Ch:--" value="483650">
+                <frequency value="483650" gr_ch="G:-- Ch:--">
                     <series>QLXD</series>
                     <band>G50</band>
                     <tx_profile/>
@@ -1509,7 +1508,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:-- Ch:--" value="485100">
+                <frequency value="485100" gr_ch="G:-- Ch:--">
                     <series>QLXD</series>
                     <band>G50</band>
                     <tx_profile/>
@@ -1528,7 +1527,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:-- Ch:--" value="487150">
+                <frequency value="487150" gr_ch="G:-- Ch:--">
                     <series>QLXD</series>
                     <band>G50</band>
                     <tx_profile/>
@@ -1547,7 +1546,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:-- Ch:--" value="488075">
+                <frequency value="488075" gr_ch="G:-- Ch:--">
                     <series>QLXD</series>
                     <band>G50</band>
                     <tx_profile/>
@@ -1566,7 +1565,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:-- Ch:--" value="490850">
+                <frequency value="490850" gr_ch="G:-- Ch:--">
                     <series>QLXD</series>
                     <band>G50</band>
                     <tx_profile/>
@@ -1585,7 +1584,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:n Ch:09" value="514125">
+                <frequency value="514125" gr_ch="G:n Ch:09">
                     <series>BLX</series>
                     <band>H9</band>
                     <tx_profile/>
@@ -1604,7 +1603,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:02 Ch:04" value="524725">
+                <frequency value="524725" gr_ch="G:02 Ch:04">
                     <series>SLX</series>
                     <band>H5</band>
                     <tx_profile/>
@@ -1623,7 +1622,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:06 Ch:05" value="527775">
+                <frequency value="527775" gr_ch="G:06 Ch:05">
                     <series>SLX</series>
                     <band>H5</band>
                     <tx_profile/>
@@ -1642,7 +1641,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:05 Ch:06" value="530500">
+                <frequency value="530500" gr_ch="G:05 Ch:06">
                     <series>SLX</series>
                     <band>H5</band>
                     <tx_profile/>
@@ -1661,7 +1660,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:06 Ch:07" value="533800">
+                <frequency value="533800" gr_ch="G:06 Ch:07">
                     <series>SLX</series>
                     <band>H5</band>
                     <tx_profile/>
@@ -1680,7 +1679,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:02 Ch:07" value="584800">
+                <frequency value="584800" gr_ch="G:02 Ch:07">
                     <series>SLX</series>
                     <band>J3</band>
                     <tx_profile/>
@@ -1699,7 +1698,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:01 Ch:07" value="586450">
+                <frequency value="586450" gr_ch="G:01 Ch:07">
                     <series>SLX</series>
                     <band>J3</band>
                     <tx_profile/>
@@ -1718,7 +1717,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:06 Ch:07" value="587800">
+                <frequency value="587800" gr_ch="G:06 Ch:07">
                     <series>SLX</series>
                     <band>J3</band>
                     <tx_profile/>
@@ -1737,7 +1736,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:06 Ch:08" value="590250">
+                <frequency value="590250" gr_ch="G:06 Ch:08">
                     <series>SLX</series>
                     <band>J3</band>
                     <tx_profile/>
@@ -1756,7 +1755,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:06 Ch:09" value="591550">
+                <frequency value="591550" gr_ch="G:06 Ch:09">
                     <series>SLX</series>
                     <band>J3</band>
                     <tx_profile/>
@@ -1775,7 +1774,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:03 Ch:11" value="593600">
+                <frequency value="593600" gr_ch="G:03 Ch:11">
                     <series>SLX</series>
                     <band>J3</band>
                     <tx_profile/>
@@ -1794,7 +1793,7 @@
                         </profile>
                     </additional_compat>
                 </frequency>
-                <frequency gr_ch="G:01 Ch:12" value="594750">
+                <frequency value="594750" gr_ch="G:01 Ch:12">
                     <series>SLX</series>
                     <band>J3</band>
                     <tx_profile/>
@@ -1814,7 +1813,7 @@
                     </additional_compat>
                 </frequency>
             </frequencies>
-            <device_list zone_uuid="{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}" date="Tue Mar 10 2026" time="07:21:09" part="1" parts="1" zone="Default" version="0.3" cfl_id="7b9caff2-8c28-4eec-b0e5-2df8f671ce72">
+            <device_list parts="1" date="Tue Mar 10 2026" cfl_id="7b9caff2-8c28-4eec-b0e5-2df8f671ce72" zone="Default" zone_uuid="{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}" version="0.3" time="07:21:09" part="1">
                 <devices count="22">
                     <device>
                         <cid>04109C8D-DD8C-4817-9FC0-AC170735DCAF</cid>
@@ -1831,7 +1830,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -1845,7 +1844,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="QLXD4" uuid="13a33abc-d6fb-4d61-9d32-ba66eea9e895"/>
+                                <inclusion_group name="QLXD4" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -1864,7 +1863,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -1878,7 +1877,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="QLXD4" uuid="13a33abc-d6fb-4d61-9d32-ba66eea9e895"/>
+                                <inclusion_group name="QLXD4" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -1897,7 +1896,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -1911,7 +1910,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="SLX H5 House" uuid="5d9f0f27-0b8d-4a43-9714-7e60340097e4"/>
+                                <inclusion_group name="SLX H5 House" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -1930,7 +1929,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -1944,7 +1943,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="SLX J3 House" uuid="17a4b85f-a8d9-4c52-aad4-a1881e8a19ab"/>
+                                <inclusion_group name="SLX J3 House" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -1963,7 +1962,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -1977,7 +1976,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="SLX H5 House" uuid="5d9f0f27-0b8d-4a43-9714-7e60340097e4"/>
+                                <inclusion_group name="SLX H5 House" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -1996,7 +1995,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2010,7 +2009,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="SLX H5 House" uuid="5d9f0f27-0b8d-4a43-9714-7e60340097e4"/>
+                                <inclusion_group name="SLX H5 House" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2029,7 +2028,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2043,7 +2042,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="QLXD4" uuid="13a33abc-d6fb-4d61-9d32-ba66eea9e895"/>
+                                <inclusion_group name="QLXD4" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2062,7 +2061,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2076,7 +2075,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="SLX J3 House" uuid="17a4b85f-a8d9-4c52-aad4-a1881e8a19ab"/>
+                                <inclusion_group name="SLX J3 House" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2095,7 +2094,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2109,7 +2108,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="SLX H5 House" uuid="5d9f0f27-0b8d-4a43-9714-7e60340097e4"/>
+                                <inclusion_group name="SLX H5 House" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2128,7 +2127,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2142,7 +2141,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="QLXD4" uuid="13a33abc-d6fb-4d61-9d32-ba66eea9e895"/>
+                                <inclusion_group name="QLXD4" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2161,7 +2160,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2175,7 +2174,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="SLX J3 House" uuid="17a4b85f-a8d9-4c52-aad4-a1881e8a19ab"/>
+                                <inclusion_group name="SLX J3 House" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2194,7 +2193,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2208,7 +2207,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="BLX" uuid="f24087bf-16da-4bea-bc98-0b9ffc24343f"/>
+                                <inclusion_group name="BLX" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2227,7 +2226,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2241,7 +2240,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="QLXD4" uuid="13a33abc-d6fb-4d61-9d32-ba66eea9e895"/>
+                                <inclusion_group name="QLXD4" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2260,7 +2259,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2274,7 +2273,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="QLXD4" uuid="13a33abc-d6fb-4d61-9d32-ba66eea9e895"/>
+                                <inclusion_group name="QLXD4" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2293,7 +2292,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2307,7 +2306,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="QLXD4" uuid="13a33abc-d6fb-4d61-9d32-ba66eea9e895"/>
+                                <inclusion_group name="QLXD4" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2326,7 +2325,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2340,7 +2339,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="SLX J3 House" uuid="17a4b85f-a8d9-4c52-aad4-a1881e8a19ab"/>
+                                <inclusion_group name="SLX J3 House" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2359,7 +2358,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2373,7 +2372,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="SLX J3 House" uuid="17a4b85f-a8d9-4c52-aad4-a1881e8a19ab"/>
+                                <inclusion_group name="SLX J3 House" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2392,7 +2391,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2406,7 +2405,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="SLX J3 House" uuid="17a4b85f-a8d9-4c52-aad4-a1881e8a19ab"/>
+                                <inclusion_group name="SLX J3 House" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2425,7 +2424,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2439,7 +2438,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="QLXD4" uuid="13a33abc-d6fb-4d61-9d32-ba66eea9e895"/>
+                                <inclusion_group name="QLXD4" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2458,7 +2457,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2472,7 +2471,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="QLXD4" uuid="13a33abc-d6fb-4d61-9d32-ba66eea9e895"/>
+                                <inclusion_group name="QLXD4" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2491,7 +2490,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2505,7 +2504,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="SLX J3 House" uuid="17a4b85f-a8d9-4c52-aad4-a1881e8a19ab"/>
+                                <inclusion_group name="SLX J3 House" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2524,7 +2523,7 @@
                         </wwb_types>
                         <diversity>0</diversity>
                         <zone_name>Default</zone_name>
-                        <zone_uuid>{8a4c01fd-df4c-4d3f-8c8f-6a75df104e54}</zone_uuid>
+                        <zone_uuid>{47cc4ce8-c747-4f41-b9fb-9c9fdb896fd3}</zone_uuid>
                         <channel_count>1</channel_count>
                         <diversity>0</diversity>
                         <channels>
@@ -2538,7 +2537,7 @@
                                 <color>#000000</color>
                                 <diversity>0</diversity>
                                 <linked_devices count="0"/>
-                                <inclusion_group name="QLXD4" uuid="13a33abc-d6fb-4d61-9d32-ba66eea9e895"/>
+                                <inclusion_group name="QLXD4" uuid=""/>
                             </channel>
                         </channels>
                     </device>
@@ -2586,22 +2585,22 @@
     <plot_info>
         <showlink_plot version="1.1">
             <plots>
-                <plot title="ShowLink plot" geometry="01d9d0cb000300000000001e0000005c000005ff000001f50000001e00000078000005ff000001f500000000000000000a000000001e00000078000005ff000001f5" visible="false"/>
+                <plot title="ShowLink plot" visible="false" geometry="01d9d0cb000300000000001e0000005c000003ef000001fe0000001e00000078000003ef000001fe000000000000000006900000001e00000078000003ef000001fe"/>
             </plots>
         </showlink_plot>
         <coordination_plot version="1.2">
             <plots/>
-            <start>471.000 MHz</start>
-            <center>540.000 MHz</center>
-            <end>609.000 MHz</end>
-            <span>138.000 MHz</span>
+            <start>546.934 MHz</start>
+            <center>583.876 MHz</center>
+            <end>620.818 MHz</end>
+            <span>73.884 MHz</span>
         </coordination_plot>
     </plot_info>
     <custom_user_group_list>
-        <inclusion_list name="Custom" active="true" uuid="d2e70e2f-4aca-4396-8ae4-8ea2b1a4c336" version="1.0">
-            <inclusion_group name="USA" uuid="c4106f7b-80d9-4efd-a42b-7d4a941aaa54" version="1.0" color="#585858">
-                <freqs count="0" units="KHz"/>
-                <freq_ranges count="1" units="KHz">
+        <inclusion_list name="Custom" active="true" version="1.0" auto-generated-list="0" uuid="d2e70e2f-4aca-4396-8ae4-8ea2b1a4c336">
+            <inclusion_group name="USA" auto-generated-group="0" version="1.0" color="#585858" uuid="c4106f7b-80d9-4efd-a42b-7d4a941aaa54">
+                <freqs units="KHz" count="0"/>
+                <freq_ranges units="KHz" count="1">
                     <fr>
                         <f>470000</f>
                         <f>608000</f>
@@ -2611,66 +2610,48 @@
         </inclusion_list>
     </custom_user_group_list>
     <band_plan_group_list version="1.0">
-        <band_plan_list name="Theatre" active="true" uuid="3fd4cfc3-4bda-42af-ade1-ca7a1038a281" version="1.0">
-            <inclusion_group name="QLXD4" uuid="13a33abc-d6fb-4d61-9d32-ba66eea9e895" version="1.0" color="#585858">
-                <freqs count="0" units="KHz"/>
-                <freq_ranges count="1" units="KHz">
+        <band_plan_list name="Theatre" active="true" version="1.0" auto-generated-list="0" uuid="3fd4cfc3-4bda-42af-ade1-ca7a1038a281">
+            <inclusion_group name="QLXD4" auto-generated-group="0" version="1.0" color="#585858" uuid="13a33abc-d6fb-4d61-9d32-ba66eea9e895">
+                <freqs units="KHz" count="0"/>
+                <freq_ranges units="KHz" count="1">
                     <fr>
                         <f>470000</f>
                         <f>512000</f>
                     </fr>
                 </freq_ranges>
             </inclusion_group>
-            <inclusion_group name="SLX H5 House" uuid="5d9f0f27-0b8d-4a43-9714-7e60340097e4" version="1.0" color="#585858">
-                <freqs count="0" units="KHz"/>
-                <freq_ranges count="1" units="KHz">
+            <inclusion_group name="SLX H5 House" auto-generated-group="0" version="1.0" color="#585858" uuid="5d9f0f27-0b8d-4a43-9714-7e60340097e4">
+                <freqs units="KHz" count="0"/>
+                <freq_ranges units="KHz" count="1">
                     <fr>
                         <f>518000</f>
                         <f>542000</f>
                     </fr>
                 </freq_ranges>
             </inclusion_group>
-            <inclusion_group name="BLX" uuid="f24087bf-16da-4bea-bc98-0b9ffc24343f" version="1.0" color="#585858">
-                <freqs count="0" units="KHz"/>
-                <freq_ranges count="1" units="KHz">
+            <inclusion_group name="BLX" auto-generated-group="0" version="1.0" color="#585858" uuid="f24087bf-16da-4bea-bc98-0b9ffc24343f">
+                <freqs units="KHz" count="0"/>
+                <freq_ranges units="KHz" count="1">
                     <fr>
                         <f>512000</f>
                         <f>541000</f>
                     </fr>
                 </freq_ranges>
             </inclusion_group>
-            <inclusion_group name="SLX J3 Cart" uuid="41a19131-fb31-48db-8779-2f8a6b5d9c3f" version="1.0" color="#585858">
-                <freqs count="0" units="KHz"/>
-                <freq_ranges count="1" units="KHz">
-                    <fr>
-                        <f>572000</f>
-                        <f>594000</f>
-                    </fr>
-                </freq_ranges>
-            </inclusion_group>
-            <inclusion_group name="SLX J3 House" uuid="17a4b85f-a8d9-4c52-aad4-a1881e8a19ab" version="1.0" color="#585858">
-                <freqs count="0" units="KHz"/>
-                <freq_ranges count="1" units="KHz">
+            <inclusion_group name="SLX J3 House" auto-generated-group="0" version="1.0" color="#585858" uuid="17a4b85f-a8d9-4c52-aad4-a1881e8a19ab">
+                <freqs units="KHz" count="0"/>
+                <freq_ranges units="KHz" count="1">
                     <fr>
                         <f>572000</f>
                         <f>595000</f>
                     </fr>
                 </freq_ranges>
             </inclusion_group>
-            <inclusion_group name="EW100 G3" uuid="51065b64-f376-4199-94a0-1b3b72b5cab8" version="1.0" color="#585858">
-                <freqs count="0" units="KHz"/>
-                <freq_ranges count="1" units="KHz">
-                    <fr>
-                        <f>596000</f>
-                        <f>607000</f>
-                    </fr>
-                </freq_ranges>
-            </inclusion_group>
         </band_plan_list>
     </band_plan_group_list>
-    <coordinated_data_root id="b794916b-06e0-45d3-9f1a-93a25a3f3efa" version="0.3">
-        <mic_channels count="22" units="khz">
-            <freq_entry tag="" id="784390CC-CB7D-445C-8152-2DE0C5EB9731" color="#0055ff">
+    <coordinated_data_root version="0.3" id="b794916b-06e0-45d3-9f1a-93a25a3f3efa">
+        <mic_channels units="khz" count="22">
+            <freq_entry tag="" color="#0055ff" id="784390CC-CB7D-445C-8152-2DE0C5EB9731">
                 <compat_key>
                     <zone>Default</zone>
                     <series>QLXD</series>
@@ -2689,7 +2670,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>QLXD4</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>784390CC-CB7D-445C-8152-2DE0C5EB9731</source_id>
@@ -2700,7 +2681,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="04109C8D-DD8C-4817-9FC0-AC170735DCAF" color="#0055ff">
+            <freq_entry tag="" color="#0055ff" id="04109C8D-DD8C-4817-9FC0-AC170735DCAF">
                 <compat_key>
                     <zone>Default</zone>
                     <series>QLXD</series>
@@ -2719,7 +2700,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>QLXD4</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>04109C8D-DD8C-4817-9FC0-AC170735DCAF</source_id>
@@ -2730,7 +2711,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="0B36B0C9-2B8C-45B1-AFA0-50341FAEAB3B" color="#0055ff">
+            <freq_entry tag="" color="#0055ff" id="0B36B0C9-2B8C-45B1-AFA0-50341FAEAB3B">
                 <compat_key>
                     <zone>Default</zone>
                     <series>QLXD</series>
@@ -2749,7 +2730,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>QLXD4</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>0B36B0C9-2B8C-45B1-AFA0-50341FAEAB3B</source_id>
@@ -2760,7 +2741,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="7EE65E1B-EA1B-4BF0-B316-F4AD533D5B2F" color="#0055ff">
+            <freq_entry tag="" color="#0055ff" id="7EE65E1B-EA1B-4BF0-B316-F4AD533D5B2F">
                 <compat_key>
                     <zone>Default</zone>
                     <series>QLXD</series>
@@ -2779,7 +2760,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>QLXD4</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>7EE65E1B-EA1B-4BF0-B316-F4AD533D5B2F</source_id>
@@ -2790,7 +2771,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="66E6D3C3-90A8-4519-BC2D-AD753F41990C" color="#0055ff">
+            <freq_entry tag="" color="#0055ff" id="66E6D3C3-90A8-4519-BC2D-AD753F41990C">
                 <compat_key>
                     <zone>Default</zone>
                     <series>QLXD</series>
@@ -2809,7 +2790,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>QLXD4</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>66E6D3C3-90A8-4519-BC2D-AD753F41990C</source_id>
@@ -2820,7 +2801,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="7F84FA36-4C20-419E-8C9D-30BB42589441" color="#0055ff">
+            <freq_entry tag="" color="#0055ff" id="7F84FA36-4C20-419E-8C9D-30BB42589441">
                 <compat_key>
                     <zone>Default</zone>
                     <series>QLXD</series>
@@ -2839,7 +2820,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>QLXD4</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>7F84FA36-4C20-419E-8C9D-30BB42589441</source_id>
@@ -2850,7 +2831,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="4B1D36CA-A933-423A-984B-5243CCEB43E0" color="#0055ff">
+            <freq_entry tag="" color="#0055ff" id="4B1D36CA-A933-423A-984B-5243CCEB43E0">
                 <compat_key>
                     <zone>Default</zone>
                     <series>QLXD</series>
@@ -2869,7 +2850,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>QLXD4</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>4B1D36CA-A933-423A-984B-5243CCEB43E0</source_id>
@@ -2880,7 +2861,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="B1CC596E-108B-476F-AEB8-5225CCD81C4B" color="#0055ff">
+            <freq_entry tag="" color="#0055ff" id="B1CC596E-108B-476F-AEB8-5225CCD81C4B">
                 <compat_key>
                     <zone>Default</zone>
                     <series>QLXD</series>
@@ -2899,7 +2880,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>QLXD4</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>B1CC596E-108B-476F-AEB8-5225CCD81C4B</source_id>
@@ -2910,7 +2891,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="D5CEBBCE-A428-4259-A1DD-F2F3FF3162B8" color="#0055ff">
+            <freq_entry tag="" color="#0055ff" id="D5CEBBCE-A428-4259-A1DD-F2F3FF3162B8">
                 <compat_key>
                     <zone>Default</zone>
                     <series>QLXD</series>
@@ -2929,7 +2910,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>QLXD4</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>D5CEBBCE-A428-4259-A1DD-F2F3FF3162B8</source_id>
@@ -2940,7 +2921,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="B6F5CAA7-1354-4E16-A8C2-4A67026E6381" color="#0055ff">
+            <freq_entry tag="" color="#0055ff" id="B6F5CAA7-1354-4E16-A8C2-4A67026E6381">
                 <compat_key>
                     <zone>Default</zone>
                     <series>QLXD</series>
@@ -2959,7 +2940,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>QLXD4</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>B6F5CAA7-1354-4E16-A8C2-4A67026E6381</source_id>
@@ -2970,7 +2951,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="76E06A4A-6BDF-4314-84DE-21E65A8BEAF3" color="#aa00ff">
+            <freq_entry tag="" color="#aa00ff" id="76E06A4A-6BDF-4314-84DE-21E65A8BEAF3">
                 <compat_key>
                     <zone>Default</zone>
                     <series>BLX</series>
@@ -2989,7 +2970,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>BLX4R</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>76E06A4A-6BDF-4314-84DE-21E65A8BEAF3</source_id>
@@ -3000,7 +2981,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="4407E5BF-17D7-4875-8C3E-F0A4F7126BC8" color="#aa00ff">
+            <freq_entry tag="" color="#aa00ff" id="4407E5BF-17D7-4875-8C3E-F0A4F7126BC8">
                 <compat_key>
                     <zone>Default</zone>
                     <series>SLX</series>
@@ -3019,7 +3000,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>SLX</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>4407E5BF-17D7-4875-8C3E-F0A4F7126BC8</source_id>
@@ -3030,7 +3011,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="6255F5F8-AC03-4F37-BFDC-FD3471327D03" color="#aa00ff">
+            <freq_entry tag="" color="#aa00ff" id="6255F5F8-AC03-4F37-BFDC-FD3471327D03">
                 <compat_key>
                     <zone>Default</zone>
                     <series>SLX</series>
@@ -3049,7 +3030,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>SLX</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>6255F5F8-AC03-4F37-BFDC-FD3471327D03</source_id>
@@ -3060,7 +3041,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="2953DA19-37D1-4C4F-A818-60238E2CBE52" color="#aa00ff">
+            <freq_entry tag="" color="#aa00ff" id="2953DA19-37D1-4C4F-A818-60238E2CBE52">
                 <compat_key>
                     <zone>Default</zone>
                     <series>SLX</series>
@@ -3079,7 +3060,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>SLX</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>2953DA19-37D1-4C4F-A818-60238E2CBE52</source_id>
@@ -3090,7 +3071,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="1DB32874-A9BF-41A6-9A40-025CE950326B" color="#aa00ff">
+            <freq_entry tag="" color="#aa00ff" id="1DB32874-A9BF-41A6-9A40-025CE950326B">
                 <compat_key>
                     <zone>Default</zone>
                     <series>SLX</series>
@@ -3109,7 +3090,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>SLX</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>1DB32874-A9BF-41A6-9A40-025CE950326B</source_id>
@@ -3120,7 +3101,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="712966E3-C568-4FF5-93F3-9B41E6D0EEEE" color="#aa00ff">
+            <freq_entry tag="" color="#aa00ff" id="712966E3-C568-4FF5-93F3-9B41E6D0EEEE">
                 <compat_key>
                     <zone>Default</zone>
                     <series>SLX</series>
@@ -3129,8 +3110,8 @@
                     <incl_group>17a4b85f-a8d9-4c52-aad4-a1881e8a19ab</incl_group>
                 </compat_key>
                 <compat_prof_id>2ab197f5-5903-cefc-056f-46b4438bdace</compat_prof_id>
-                <value>586450</value>
-                <gr_ch>G:01 Ch:07</gr_ch>
+                <value>589800</value>
+                <gr_ch>G:05 Ch:10</gr_ch>
                 <context_role>2</context_role>
                 <origin>0</origin>
                 <compat_level>0</compat_level>
@@ -3139,7 +3120,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>SLX</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>712966E3-C568-4FF5-93F3-9B41E6D0EEEE</source_id>
@@ -3150,7 +3131,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="8815F098-3CE3-4FBB-BCE2-B77F09D99D07" color="#aa00ff">
+            <freq_entry tag="" color="#aa00ff" id="8815F098-3CE3-4FBB-BCE2-B77F09D99D07">
                 <compat_key>
                     <zone>Default</zone>
                     <series>SLX</series>
@@ -3159,8 +3140,8 @@
                     <incl_group>17a4b85f-a8d9-4c52-aad4-a1881e8a19ab</incl_group>
                 </compat_key>
                 <compat_prof_id>2ab197f5-5903-cefc-056f-46b4438bdace</compat_prof_id>
-                <value>587800</value>
-                <gr_ch>G:06 Ch:07</gr_ch>
+                <value>591500</value>
+                <gr_ch>G:05 Ch:11</gr_ch>
                 <context_role>2</context_role>
                 <origin>0</origin>
                 <compat_level>0</compat_level>
@@ -3169,7 +3150,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>SLX</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>8815F098-3CE3-4FBB-BCE2-B77F09D99D07</source_id>
@@ -3180,7 +3161,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="CCBE51BC-907F-48B4-A17E-1AF199F68EB0" color="#aa00ff">
+            <freq_entry tag="" color="#aa00ff" id="CCBE51BC-907F-48B4-A17E-1AF199F68EB0">
                 <compat_key>
                     <zone>Default</zone>
                     <series>SLX</series>
@@ -3189,8 +3170,8 @@
                     <incl_group>17a4b85f-a8d9-4c52-aad4-a1881e8a19ab</incl_group>
                 </compat_key>
                 <compat_prof_id>2ab197f5-5903-cefc-056f-46b4438bdace</compat_prof_id>
-                <value>590250</value>
-                <gr_ch>G:06 Ch:08</gr_ch>
+                <value>592775</value>
+                <gr_ch>G:04 Ch:11</gr_ch>
                 <context_role>2</context_role>
                 <origin>0</origin>
                 <compat_level>0</compat_level>
@@ -3199,7 +3180,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>SLX</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>CCBE51BC-907F-48B4-A17E-1AF199F68EB0</source_id>
@@ -3210,7 +3191,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="981A7F33-3667-49BC-BD3C-A02B8CF70F4A" color="#aa00ff">
+            <freq_entry tag="" color="#aa00ff" id="981A7F33-3667-49BC-BD3C-A02B8CF70F4A">
                 <compat_key>
                     <zone>Default</zone>
                     <series>SLX</series>
@@ -3219,17 +3200,17 @@
                     <incl_group>17a4b85f-a8d9-4c52-aad4-a1881e8a19ab</incl_group>
                 </compat_key>
                 <compat_prof_id>2ab197f5-5903-cefc-056f-46b4438bdace</compat_prof_id>
-                <value>591550</value>
-                <gr_ch>G:06 Ch:09</gr_ch>
-                <context_role>2</context_role>
+                <value>585750</value>
+                <gr_ch>G:05 Ch:07</gr_ch>
+                <context_role>7</context_role>
                 <origin>0</origin>
                 <compat_level>0</compat_level>
                 <coord_order>400161200</coord_order>
                 <imd_source>1</imd_source>
                 <vip>0</vip>
-                <synth_status>0</synth_status>
+                <synth_status>1</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>SLX</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>981A7F33-3667-49BC-BD3C-A02B8CF70F4A</source_id>
@@ -3240,7 +3221,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="94CF2276-188E-4B2B-9508-77053F97E988" color="#aa00ff">
+            <freq_entry tag="" color="#aa00ff" id="94CF2276-188E-4B2B-9508-77053F97E988">
                 <compat_key>
                     <zone>Default</zone>
                     <series>SLX</series>
@@ -3249,8 +3230,8 @@
                     <incl_group>17a4b85f-a8d9-4c52-aad4-a1881e8a19ab</incl_group>
                 </compat_key>
                 <compat_prof_id>2ab197f5-5903-cefc-056f-46b4438bdace</compat_prof_id>
-                <value>593600</value>
-                <gr_ch>G:03 Ch:11</gr_ch>
+                <value>587300</value>
+                <gr_ch>G:05 Ch:08</gr_ch>
                 <context_role>2</context_role>
                 <origin>0</origin>
                 <compat_level>0</compat_level>
@@ -3259,7 +3240,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>SLX</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>94CF2276-188E-4B2B-9508-77053F97E988</source_id>
@@ -3270,7 +3251,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="25ADD7A6-20E1-4BD4-8375-962184356217" color="#aa00ff">
+            <freq_entry tag="" color="#aa00ff" id="25ADD7A6-20E1-4BD4-8375-962184356217">
                 <compat_key>
                     <zone>Default</zone>
                     <series>SLX</series>
@@ -3279,8 +3260,8 @@
                     <incl_group>17a4b85f-a8d9-4c52-aad4-a1881e8a19ab</incl_group>
                 </compat_key>
                 <compat_prof_id>2ab197f5-5903-cefc-056f-46b4438bdace</compat_prof_id>
-                <value>594750</value>
-                <gr_ch>G:01 Ch:12</gr_ch>
+                <value>588400</value>
+                <gr_ch>G:05 Ch:09</gr_ch>
                 <context_role>2</context_role>
                 <origin>0</origin>
                 <compat_level>0</compat_level>
@@ -3289,7 +3270,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>SLX</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>25ADD7A6-20E1-4BD4-8375-962184356217</source_id>
@@ -3300,7 +3281,7 @@
                     <dev_type>Rack</dev_type>
                 </dev_category>
             </freq_entry>
-            <freq_entry tag="" id="6049FC1F-D12A-4525-B458-59E58065DF09" color="#aa00ff">
+            <freq_entry tag="" color="#aa00ff" id="6049FC1F-D12A-4525-B458-59E58065DF09">
                 <compat_key>
                     <zone>Default</zone>
                     <series>SLX</series>
@@ -3309,8 +3290,8 @@
                     <incl_group>17a4b85f-a8d9-4c52-aad4-a1881e8a19ab</incl_group>
                 </compat_key>
                 <compat_prof_id>2ab197f5-5903-cefc-056f-46b4438bdace</compat_prof_id>
-                <value>584800</value>
-                <gr_ch>G:02 Ch:07</gr_ch>
+                <value>584500</value>
+                <gr_ch>G:05 Ch:06</gr_ch>
                 <context_role>2</context_role>
                 <origin>0</origin>
                 <compat_level>0</compat_level>
@@ -3319,7 +3300,7 @@
                 <vip>0</vip>
                 <synth_status>0</synth_status>
                 <chann_num>-1</chann_num>
-                <diversity div_mode="0" div_partner_id="-1"/>
+                <diversity div_partner_id="-1" div_mode="0"/>
                 <model>SLX</model>
                 <manufacturer>Shure</manufacturer>
                 <source_id>6049FC1F-D12A-4525-B458-59E58065DF09</source_id>
@@ -3331,14 +3312,14 @@
                 </dev_category>
             </freq_entry>
         </mic_channels>
-        <compatibility_profile_settings count="4" version="1.0">
+        <compatibility_profile_settings version="1.0" count="4">
             <profile>
                 <band>H9</band>
                 <series>BLX</series>
                 <tx_profile/>
                 <zone>Default</zone>
                 <incl_group>f24087bf-16da-4bea-bc98-0b9ffc24343f</incl_group>
-                <compat_profile synthesizable="1" id="302ebb71-d063-2bcd-5d5c-ebf6cbbae67e" name="More Frequencies" version="0.0.0.1" imd_source="1">
+                <compat_profile name="More Frequencies" synthesizable="1" version="0.0.0.1" imd_source="1" id="302ebb71-d063-2bcd-5d5c-ebf6cbbae67e">
                     <spacing freq_units="KHz">
                         <ch_ch>750</ch_ch>
                         <imd_2t3o>175</imd_2t3o>
@@ -3360,7 +3341,7 @@
                 <tx_profile/>
                 <zone>Default</zone>
                 <incl_group>13a33abc-d6fb-4d61-9d32-ba66eea9e895</incl_group>
-                <compat_profile synthesizable="1" id="4b942b0c-ebc4-3592-83e6-e499802e9a7d" name="Standard" version="0.0.0.1" imd_source="1">
+                <compat_profile name="Standard" synthesizable="1" version="0.0.0.1" imd_source="1" id="4b942b0c-ebc4-3592-83e6-e499802e9a7d">
                     <spacing freq_units="KHz">
                         <ch_ch>350</ch_ch>
                         <imd_2t3o>75</imd_2t3o>
@@ -3382,7 +3363,7 @@
                 <tx_profile/>
                 <zone>Default</zone>
                 <incl_group>5d9f0f27-0b8d-4a43-9714-7e60340097e4</incl_group>
-                <compat_profile synthesizable="1" id="ad8ee13c-bb9c-251b-3af2-cc0ac9ef32c6" name="More Frequencies" version="0.0.0.1" imd_source="1">
+                <compat_profile name="More Frequencies" synthesizable="1" version="0.0.0.1" imd_source="1" id="ad8ee13c-bb9c-251b-3af2-cc0ac9ef32c6">
                     <spacing freq_units="KHz">
                         <ch_ch>1100</ch_ch>
                         <imd_2t3o>300</imd_2t3o>
@@ -3404,7 +3385,7 @@
                 <tx_profile/>
                 <zone>Default</zone>
                 <incl_group>17a4b85f-a8d9-4c52-aad4-a1881e8a19ab</incl_group>
-                <compat_profile synthesizable="1" id="8e2a8c30-f58e-d589-d192-77471bb6c128" name="More Frequencies" version="0.0.0.1" imd_source="1">
+                <compat_profile name="More Frequencies" synthesizable="1" version="0.0.0.1" imd_source="1" id="8e2a8c30-f58e-d589-d192-77471bb6c128">
                     <spacing freq_units="KHz">
                         <ch_ch>1100</ch_ch>
                         <imd_2t3o>300</imd_2t3o>
@@ -3467,7 +3448,7 @@
             <sort_section>4</sort_section>
             <sort_order>0</sort_order>
         </chooser_widget>
-        <device_chooser_layout>34,925,33,34,33,34</device_chooser_layout>
+        <device_chooser_layout>36,912,36,36,37,36</device_chooser_layout>
         <device_chooser_selection>0,1,0,0,0,0</device_chooser_selection>
         <strip_parameters>
             <enabled_options>CS_GraphicsChannelNameNetworkLockWidget,CS_FrequencyTvChannelWidget,CS_GraphicsRfAudioWidget,CS_TxInfoWidget,CS_GraphicsRfPowerContainer,CS_GraphicsEncryptionContainer,CS_GraphicsBatteryAudioModeWidget,CS_GraphicsCarouselContainer,CS_GraphicsChargerStripView,CS_GraphicsAccessPointStripView</enabled_options>
@@ -3477,7 +3458,7 @@
             <plot_view_mode>2</plot_view_mode>
         </autolog_parameters>
         <monitoring_pager version="1.1">
-            <view id="{31f57f0f-0ec3-44b1-8164-7343cb7fdea8}" name="View 1" active="true"/>
+            <view name="View 1" active="true" id="{31f57f0f-0ec3-44b1-8164-7343cb7fdea8}"/>
         </monitoring_pager>
         <monitoring_registry version="1.1">
             <view id="{31f57f0f-0ec3-44b1-8164-7343cb7fdea8}">
