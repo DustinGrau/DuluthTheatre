@@ -5,6 +5,7 @@ Breakers are located in the shop in the double-door area beside the washer/dryer
 | Breaker # | Location | Notes|
 |-----------|----------|------|
 | 1  | Left Wing  | All outlets   |
+| 3  | House Left/Right | May trip if both Canto spots are plugged in |
 | 7  | Tech Booth | Sound Area    |
 | 9  | Tech Booth | Lights Area   |
 | 15 | Tech Booth | Center Column |
