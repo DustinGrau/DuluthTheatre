@@ -107,7 +107,7 @@ As of February 2026 the Matrix outputs have been utilized to produce a mono outp
 | Output | Source | Notes |
 |--------|--------|-------|
 | 1  | Aux 1 | Stage Monitors |
-| 2  | - |  |
+| 2  | Matrix3 | Live Out |
 | 3  | Aux 3 | Wing Monitors |
 | 4  | - |  |
 | 5  | - |  |
@@ -124,6 +124,26 @@ As of February 2026 the Matrix outputs have been utilized to produce a mono outp
 | 16 | Main R | House Right |
 
 > 💡 Everything is just signal routing. The mixer just gets audio from point A to point B.
+
+### Recording Live Feeds
+
+Output from `Matrix2` is intended to provide a live feed to the iMac for recording of performances. This is a house mix plus Aux 2 which gangs the overhead stage mics for ambiant sounds.
+
+**Master:** 0dB
+**Send From:**
+- Aux 2: -30dB
+  - Stage L (Ch14): -10dB
+  - Stage C (Ch15): -10dB
+  - Stage R (Ch16): -10dB
+- St. L: -20dB
+- St. R: -20dB
+
+Output from `Matrix3` is an all-purpose feed for the school or anyone wanting a direct output from the console.
+
+**Master:** 0dB
+**Send From:**
+- St. L: -4dB
+- St. R: -4dB
 
 ## [Yamaha Tio1608-D Stagebox](https://usa.yamaha.com/products/proaudio/interfaces/tio1608-d2/index.html)
 
